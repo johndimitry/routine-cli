@@ -1,0 +1,8 @@
+{
+  "organize": {
+    "images": ["jpg", "jpeg", "png", "webp", "gif"],
+    "documents": ["pdf", "doc", "docx", "txt", "md"],
+    "spreadsheets": ["csv", "xls", "xlsx"],
+    "archives": ["zip", "rar", "7z"]
+  }
+}
